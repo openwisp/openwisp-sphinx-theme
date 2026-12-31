@@ -3,4 +3,4 @@
 set -euo pipefail
 
 # Reviews sync PR files into the working copy after installing dependencies.
-python -m pip install -e . sphinx
+python -m pip install -e . -r requirements.txt
