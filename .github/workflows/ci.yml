@@ -57,5 +57,8 @@ jobs:
         id: deps
         run: ./install-ci-deps.sh
 
+      - name: Install the packaged theme
+        run: python -m pip install --force-reinstall --no-deps .
+
       - name: Build the demo documentation
         run: python -m sphinx -W --keep-going -b html doc build/html
