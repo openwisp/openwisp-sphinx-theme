@@ -2,4 +2,5 @@
 # Install the dependencies needed to build the demo documentation.
 set -euo pipefail
 
-python -m pip install . sphinx
+# Reviews sync PR files into the working copy after installing dependencies.
+python -m pip install -e . sphinx
